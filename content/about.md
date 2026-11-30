@@ -44,4 +44,8 @@ display_date: "2025年11月11日"
 - 掘金：[张鹏超](https://juejin.cn/user/2662372227160282)
 - Email：Yi.Meng-@outlook.com
 
+### 我的文件分享
+
+<a href="https://nas.zhangpengchao.com:5667" target="_blank" rel="noopener">我的文件分享</a>
+
 > 走过的路、写过的码、拍过的照片——都是回忆留下的足迹。

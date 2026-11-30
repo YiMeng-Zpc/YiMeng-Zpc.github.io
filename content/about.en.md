@@ -42,6 +42,10 @@ This is my window to the world. Code, notes, travel logs, and essays will all sl
 - GitHub: [YiMeng-Zpc](https://github.com/YiMeng-Zpc)
 - Email: Yi.Meng-@outlook.com
 
+### My File Share
+
+<a href="https://nas.zhangpengchao.com:5667" target="_blank" rel="noopener">My File Share</a>
+
 > Social profiles with the same name help search engines associate this site with a single Person entity.
 
 > The roads walked, the code written, the photos taken — footprints left by memories.
